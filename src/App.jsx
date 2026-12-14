@@ -19,9 +19,7 @@ import {
 
 const WHATSAPP_NUMBER = '916375676785';
 const WHATSAPP_DISPLAY = '+91-6375676785';
-const CALL_PRIMARY_DISPLAY = '+91 83870 10001';
-const CALL_PRIMARY_TEL = 'tel:+918387010001';
-const CALL_SECONDARY_TEL = 'tel:+916375676785';
+const CALL_MAIN_TEL = 'tel:+916375676785';
 
 const MAPS_DIRECTIONS_URL =
   'https://www.google.com/maps/search/?api=1&query=The+Plants+Market+Near+Park+Avenue+Colony+Padampur+Road+Sri+Ganganagar+Rajasthan+335001';
@@ -167,32 +165,32 @@ const DEPARTMENTS = [
 
 const NURSERY_VIDEOS = [
   {
-    id: '5ux7Q4J84W0',
-    title: 'New Home Plant & Ceramic Planter Tour',
-    subtitle: 'Indoor plants, imported ceramic, sea-craft & clay pots in stock',
-    poster: '/images/video-tour-9x16.jpg',
-    url: 'https://www.youtube.com/shorts/5ux7Q4J84W0',
+    id: 'DaeZZEYJ8mt',
+    title: 'Complete Home & Kothi Garden Makeover',
+    subtitle: 'Full plant & planter setup for a newly built home in Sri Ganganagar',
+    poster: '/images/reel-DaeZZEYJ8mt.jpg',
+    url: 'https://www.instagram.com/reel/DaeZZEYJ8mt/',
   },
   {
-    id: '-_tZ21Nay3c',
-    title: 'Best Quality Palm Varieties',
-    subtitle: 'Lush Areca, Foxtail & courtyard palms on Padampur Road',
-    poster: '/images/video-palms-9x16.jpg',
-    url: 'https://www.youtube.com/shorts/-_tZ21Nay3c',
+    id: 'DfGi4eyT0Ej',
+    title: 'New Imported Ceramic Planters',
+    subtitle: 'Premium imported ceramic pots for royal home decor & gifting',
+    poster: '/images/reel-DfGi4eyT0Ej.jpg',
+    url: 'https://www.instagram.com/reel/DfGi4eyT0Ej/',
   },
   {
-    id: 'NINsltRQMr0',
-    title: 'Designer Planter Stands & Gamlas',
-    subtitle: 'Sturdy metal stands, terracotta & cement pots at nursery rates',
-    poster: '/images/video-stands-9x16.jpg',
-    url: 'https://www.youtube.com/shorts/NINsltRQMr0',
+    id: 'DdjOGgjJTjZ',
+    title: 'Designer Planter Stands Collection',
+    subtitle: 'Sturdy metal pot stand designs at special Sri Ganganagar nursery rates',
+    poster: '/images/reel-DdjOGgjJTjZ.jpg',
+    url: 'https://www.instagram.com/reel/DdjOGgjJTjZ/',
   },
   {
-    id: 'vX8T9Shzu3c',
-    title: '5 Best Composts & Organic Khad',
-    subtitle: 'Vermicompost, neem khali & bone meal at fixed wholesale prices',
-    poster: '/images/video-compost-9x16.jpg',
-    url: 'https://www.youtube.com/shorts/vX8T9Shzu3c',
+    id: 'DcVCnLHJK_X',
+    title: 'Foxtail Palms Special Nursery Offer',
+    subtitle: 'Tall, lush Foxtail palms available in limited stock on Padampur Road',
+    poster: '/images/reel-DcVCnLHJK_X.jpg',
+    url: 'https://www.instagram.com/reel/DcVCnLHJK_X/',
   },
 ];
 
@@ -242,11 +240,11 @@ export default function App() {
               Open Daily: 8:00 AM – 8:00 PM
             </span>
             <a
-              href={CALL_PRIMARY_TEL}
+              href={CALL_MAIN_TEL}
               className="inline-flex items-center gap-1.5 hover:text-[#A4E44E] transition-colors font-semibold"
             >
               <Phone className="w-3.5 h-3.5 text-[#A4E44E]" />
-              {CALL_PRIMARY_DISPLAY}
+              {WHATSAPP_DISPLAY}
             </a>
           </div>
         </div>
@@ -284,11 +282,11 @@ export default function App() {
 
           <div className="hidden sm:flex items-center gap-3">
             <a
-              href={CALL_PRIMARY_TEL}
+              href={CALL_MAIN_TEL}
               className="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl border border-[#0D3B18]/20 text-[#132316] font-semibold text-sm hover:bg-[#ECE8DA] transition-colors tabular-nums"
             >
               <Phone className="w-4 h-4 text-[#0B5E1E]" />
-              <span className="hidden xl:inline">83870 10001</span>
+              <span className="hidden xl:inline">{WHATSAPP_DISPLAY}</span>
               <span className="xl:hidden">Call Store</span>
             </a>
             <a
@@ -357,11 +355,11 @@ export default function App() {
                 Chat on WhatsApp ({WHATSAPP_DISPLAY})
               </a>
               <a
-                href={CALL_PRIMARY_TEL}
+                href={CALL_MAIN_TEL}
                 className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-[#0D3B18]/20 text-[#132316] font-semibold text-sm tabular-nums"
               >
                 <Phone className="w-4 h-4 text-[#0B5E1E]" />
-                Call Store: {CALL_PRIMARY_DISPLAY}
+                Call Store: {WHATSAPP_DISPLAY}
               </a>
             </div>
           </div>
@@ -489,7 +487,7 @@ export default function App() {
                   id={dept.id}
                   className={`${
                     index === 0 ? 'lg:col-span-7' : 'lg:col-span-5'
-                  } group rounded-3xl overflow-hidden bg-[#F7F5EE] border border-[#0D3B18]/12 card-elevation flex flex-col`}
+                  } scroll-mt-4 group rounded-3xl overflow-hidden bg-[#F7F5EE] border border-[#0D3B18]/12 card-elevation flex flex-col`}
                 >
                   <div className="overflow-hidden aspect-16/10 bg-[#DFDAC8]">
                     <img
@@ -541,7 +539,7 @@ export default function App() {
                 <article
                   key={dept.id}
                   id={dept.id}
-                  className="grid md:grid-cols-12 gap-6 p-5 sm:p-7 items-center group"
+                  className="scroll-mt-4 grid md:grid-cols-12 gap-6 p-5 sm:p-7 items-center group"
                 >
                   <div className="md:col-span-4 rounded-2xl overflow-hidden aspect-16/10 bg-[#DFDAC8]">
                     <img
@@ -619,14 +617,18 @@ export default function App() {
                     key={video.id}
                     className="rounded-2xl overflow-hidden bg-[#134620] border border-[#CBE0CD]/15 flex flex-col"
                   >
-                    <div className="relative aspect-9/16 bg-[#092610] overflow-hidden">
+                    <div
+                      className={`relative bg-[#092610] overflow-hidden ${
+                        isPlaying ? 'min-h-[540px] bg-white' : 'aspect-9/16'
+                      }`}
+                    >
                       {isPlaying ? (
                         <iframe
-                          src={`https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0&playsinline=1`}
+                          src={`https://www.instagram.com/reel/${video.id}/embed/`}
                           title={video.title}
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                           allowFullScreen
-                          className="w-full h-full border-0"
+                          className="w-full h-[540px] border-0 bg-white"
                         />
                       ) : (
                         <button
@@ -675,7 +677,7 @@ export default function App() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1 hover:text-white transition-colors"
                       >
-                        <span>Watch on YouTube</span>
+                        <span>Watch on Instagram</span>
                         <ExternalLink className="w-3 h-3" />
                       </a>
                     </div>
@@ -826,7 +828,7 @@ export default function App() {
                   </a>
 
                   <a
-                    href={CALL_PRIMARY_TEL}
+                    href={CALL_MAIN_TEL}
                     className="p-4 rounded-2xl bg-[#ECE8DA]/80 hover:bg-[#E3DEC9] border border-[#0D3B18]/10 flex items-center gap-3.5 transition-colors"
                   >
                     <span className="w-11 h-11 rounded-xl bg-[#0D3B18] text-white flex items-center justify-center shrink-0">
@@ -834,7 +836,7 @@ export default function App() {
                     </span>
                     <div>
                       <p className="text-xs font-semibold text-[#3A4E3E]">Nursery Call Desk</p>
-                      <p className="text-base font-bold text-[#0F2614]">{CALL_PRIMARY_DISPLAY}</p>
+                      <p className="text-base font-bold text-[#0F2614]">{WHATSAPP_DISPLAY}</p>
                     </div>
                   </a>
                 </div>
@@ -920,21 +922,16 @@ export default function App() {
         </section>
       </main>
 
-      {/* Footer featuring both Wide Logo & Heritage Circular Emblem */}
+      {/* Footer featuring Wide Logo only */}
       <footer className="bg-[#ECE8DA] border-t border-[#0D3B18]/12 pt-12 pb-24 sm:pb-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-12 gap-8 pb-10 border-b border-[#0D3B18]/12 items-start">
             <div className="md:col-span-6 space-y-4">
-              <div className="flex items-center gap-4">
-                <img
-                  src="/images/logo-stamp.jpg"
-                  alt="The Plants Market Circular Emblem"
-                  className="w-16 h-16 rounded-full object-cover border-2 border-[#0B5E1E]/30 shrink-0"
-                />
+              <div className="flex items-center">
                 <img
                   src="/images/logo-wide.png"
                   alt="The Plants Market Wide Logo"
-                  className="h-14 sm:h-16 w-auto object-contain"
+                  className="h-16 sm:h-20 w-auto object-contain"
                 />
               </div>
               <p className="text-sm text-[#3A4E3E] max-w-md leading-relaxed">
@@ -950,13 +947,18 @@ export default function App() {
                 Near Park Avenue Colony, Padampur Road, Sri Ganganagar, Rajasthan – 335001
               </p>
               <p className="tabular-nums">
-                <a href={CALL_PRIMARY_TEL} className="font-semibold text-[#0F2614] hover:text-[#117A2F]">
-                  Call: +91-8387010001
+                <a href={CALL_MAIN_TEL} className="font-semibold text-[#0F2614] hover:text-[#117A2F]">
+                  Call: {WHATSAPP_DISPLAY}
                 </a>
               </p>
               <p className="tabular-nums">
-                <a href={CALL_SECONDARY_TEL} className="font-semibold text-[#0F2614] hover:text-[#117A2F]">
-                  WhatsApp / Call: {WHATSAPP_DISPLAY}
+                <a
+                  href={buildWhatsAppUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#0F2614] hover:text-[#117A2F]"
+                >
+                  WhatsApp: {WHATSAPP_DISPLAY}
                 </a>
               </p>
             </div>

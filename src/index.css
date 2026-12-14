@@ -19,10 +19,17 @@
   }
 
   html {
+    scroll-padding-top: 5.25rem;
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     background-color: var(--bg-cream);
     color: var(--ink-primary);
     caret-color: var(--forest-brand);
+  }
+
+  @media (min-width: 640px) {
+    html {
+      scroll-padding-top: 6.25rem;
+    }
   }
 
   h1, h2, h3, .font-display {
